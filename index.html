@@ -8,14 +8,24 @@
       name="description"
       content="Garage Baruteau, garage automobile familial à Carcassonne depuis 1936 : entretien, réparation, diagnostic, laboratoire d’injection, chronotachygraphe et éthylotests."
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!--
+      Précharge ce qui fait le premier écran, sans attendre le JavaScript : les deux polices
+      visibles d'emblée et la photo de l'accueil. imagesrcset et imagesizes doivent rester
+      identiques à IMAGES.atelier (src/constants/images.ts) et à TAILLES_PHOTO (HeroPage),
+      sinon la photo est téléchargée deux fois.
+    -->
+    <link rel="preload" href="/garage-baruteau/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/garage-baruteau/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin />
     <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="preload"
+      as="image"
+      href="/garage-baruteau/images/atelier.jpg"
+      imagesrcset="/garage-baruteau/images/atelier-720.jpg 720w, /garage-baruteau/images/atelier-1080.jpg 1080w, /garage-baruteau/images/atelier.jpg 1344w"
+      imagesizes="(min-width: 1024px) 840px, (min-width: 640px) calc(100vw - 80px), calc(100vw - 40px)"
+      fetchpriority="high"
     />
-    <script type="module" crossorigin src="/garage-baruteau/assets/index-gMI7w9gj.js"></script>
-    <link rel="stylesheet" crossorigin href="/garage-baruteau/assets/index-wtaYbCPb.css">
+    <script type="module" crossorigin src="/garage-baruteau/assets/index-BvM8AnmI.js"></script>
+    <link rel="stylesheet" crossorigin href="/garage-baruteau/assets/index-jwc8bOyS.css">
   </head>
   <body>
     <div id="root"></div>
