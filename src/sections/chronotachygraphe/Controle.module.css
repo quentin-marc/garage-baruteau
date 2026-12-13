@@ -1,0 +1,36 @@
+.grille {
+  display: grid;
+  gap: var(--space-32);
+}
+
+.liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.element {
+  display: flex;
+  gap: var(--space-16);
+  padding: var(--space-20) 0;
+  border-top: var(--epaisseur-filet) solid var(--couleur-bordure);
+  font-size: var(--texte-17);
+  color: var(--couleur-texte);
+}
+
+.icone {
+  flex-shrink: 0;
+  color: var(--couleur-accent);
+}
+
+@media (min-width: 1024px) {
+  .grille {
+    grid-template-columns: 1fr 1.2fr;
+    gap: var(--space-64);
+    align-items: start;
+  }
+
+  .element {
+    font-size: var(--texte-18);
+  }
+}

@@ -1,0 +1,13 @@
+.lien {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  min-height: var(--cible-min);
+  font-weight: var(--graisse-forte);
+  color: var(--ton-titre);
+  text-decoration: none;
+}
+
+.lien:hover {
+  text-decoration: underline;
+}

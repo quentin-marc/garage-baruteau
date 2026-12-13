@@ -1,0 +1,19 @@
+.grille {
+  display: grid;
+  gap: var(--space-40);
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-12);
+  margin-top: var(--space-32);
+}
+
+@media (min-width: 1024px) {
+  .grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-72);
+  }
+}

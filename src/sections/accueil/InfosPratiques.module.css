@@ -1,0 +1,90 @@
+.section {
+  padding: 0 var(--space-20) var(--space-56);
+}
+
+.bandeau {
+  max-width: var(--largeur-contenu);
+  margin: 0 auto;
+  display: grid;
+  padding: var(--space-8) var(--space-24);
+  border-radius: var(--arrondi-20);
+  background: var(--couleur-fond-gris);
+}
+
+.bloc {
+  display: flex;
+  gap: var(--space-16);
+  align-items: flex-start;
+  padding: var(--space-24) 0;
+}
+
+.bloc + .bloc {
+  border-top: var(--epaisseur-filet) solid var(--couleur-bordure);
+}
+
+.icone {
+  flex-shrink: 0;
+  margin-top: var(--space-2);
+  color: var(--couleur-accent);
+}
+
+.titre {
+  margin: 0 0 var(--space-8);
+  font-size: var(--texte-14);
+  font-weight: var(--graisse-forte);
+  letter-spacing: var(--approche-surtitre);
+  text-transform: uppercase;
+  color: var(--couleur-texte-doux);
+}
+
+.texte {
+  margin: 0;
+  font-size: var(--texte-16);
+}
+
+.telephone {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-20);
+  color: var(--couleur-accent);
+  text-decoration: none;
+}
+
+.email {
+  display: flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  font-size: var(--texte-16);
+  color: var(--couleur-texte-doux);
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 640px) {
+  .section {
+    padding: 0 var(--space-40) var(--space-72);
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding: 0 var(--space-64) var(--space-96);
+  }
+
+  .bandeau {
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: var(--space-40);
+    padding: var(--space-40) var(--space-48);
+    border-radius: var(--arrondi-24);
+  }
+
+  .bloc {
+    padding: 0;
+  }
+
+  .bloc + .bloc {
+    border-top: 0;
+  }
+}

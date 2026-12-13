@@ -1,0 +1,43 @@
+.grille {
+  display: grid;
+  gap: var(--space-40);
+  align-items: center;
+}
+
+.photo {
+  object-position: 30% 50%;
+}
+
+.liste {
+  margin: var(--space-32) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.engagement {
+  display: flex;
+  gap: var(--space-16);
+  padding: var(--space-24) 0;
+  border-top: var(--epaisseur-filet) solid var(--couleur-bordure);
+}
+
+.icone {
+  flex-shrink: 0;
+  color: var(--couleur-accent);
+}
+
+.texte {
+  margin: 0;
+  color: var(--couleur-texte-doux);
+}
+
+@media (min-width: 1024px) {
+  .grille {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-72);
+  }
+
+  .photo {
+    height: var(--photo-520);
+  }
+}

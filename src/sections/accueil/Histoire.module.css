@@ -1,0 +1,9 @@
+.photo {
+  height: var(--photo-280);
+}
+
+@media (min-width: 1024px) {
+  .photo {
+    height: var(--photo-540);
+  }
+}

@@ -1,0 +1,94 @@
+.hero {
+  padding: var(--space-32) var(--space-20) var(--space-56);
+}
+
+.grille {
+  max-width: var(--largeur-contenu);
+  margin: 0 auto;
+  display: grid;
+  gap: var(--space-32);
+  align-items: center;
+}
+
+.surtitre {
+  margin: 0 0 var(--space-16);
+  font-size: var(--texte-14);
+  font-weight: var(--graisse-forte);
+  letter-spacing: var(--approche-surtitre);
+  text-transform: uppercase;
+  color: var(--couleur-accent);
+}
+
+.titre {
+  margin: 0;
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-titre);
+  font-size: var(--texte-38);
+  line-height: var(--interligne-hero);
+  letter-spacing: var(--approche-titre);
+}
+
+.texte {
+  margin: var(--space-20) 0 0;
+  max-width: var(--largeur-texte);
+  font-size: var(--texte-17);
+  color: var(--couleur-texte-doux);
+}
+
+/* Sur mobile, les deux boutons se partagent la largeur, comme dans la maquette. */
+.actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-12);
+  margin-top: var(--space-28);
+}
+
+.photo {
+  height: var(--photo-240);
+}
+
+@media (min-width: 640px) {
+  .hero {
+    padding: var(--space-48) var(--space-40) var(--space-72);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .photo {
+    height: var(--photo-460);
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding: var(--space-64) var(--space-64) var(--space-96);
+  }
+
+  .grille {
+    grid-template-columns: 1fr 1.2fr;
+    gap: var(--space-64);
+  }
+
+  .titre {
+    font-size: var(--texte-64);
+  }
+
+  .compact {
+    font-size: var(--texte-48);
+  }
+
+  .texte {
+    font-size: var(--texte-18);
+  }
+
+  .actions {
+    margin-top: var(--space-36);
+  }
+
+  .photo {
+    height: var(--photo-560);
+  }
+}

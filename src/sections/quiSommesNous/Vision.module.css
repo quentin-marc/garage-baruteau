@@ -1,0 +1,9 @@
+.photo {
+  object-position: 60% 40%;
+}
+
+@media (min-width: 1024px) {
+  .photo {
+    height: var(--photo-460);
+  }
+}

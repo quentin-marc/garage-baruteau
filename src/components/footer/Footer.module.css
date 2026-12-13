@@ -1,0 +1,107 @@
+/* Le pied de page est sombre : il redéfinit les couleurs de ton pour les horaires. */
+.pied {
+  --ton-titre: var(--couleur-fond);
+  --ton-texte: var(--couleur-texte-sur-sombre);
+  background: var(--couleur-fond-sombre);
+  color: var(--couleur-texte-sur-sombre);
+  padding: var(--space-64) var(--space-20) var(--space-40);
+  font-size: var(--texte-16);
+}
+
+.contenu {
+  max-width: var(--largeur-contenu);
+  margin: 0 auto;
+}
+
+.colonnes {
+  display: grid;
+  gap: var(--space-40);
+  padding-bottom: var(--space-40);
+  border-bottom: var(--epaisseur-filet) solid var(--couleur-pied-separateur);
+}
+
+.slogan {
+  margin: var(--space-16) 0 0;
+  max-width: var(--largeur-texte-pied);
+}
+
+.titre {
+  margin: 0 0 var(--space-16);
+  font-family: var(--police-titre);
+  font-size: var(--texte-14);
+  font-weight: var(--graisse-forte);
+  letter-spacing: var(--approche-surtitre);
+  text-transform: uppercase;
+  color: var(--couleur-fond);
+}
+
+.coordonnees {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.plan {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lien {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--cible-min);
+  color: var(--couleur-texte-sur-sombre);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.lien:hover {
+  color: var(--couleur-fond);
+}
+
+.fort {
+  color: var(--couleur-fond);
+  font-weight: var(--graisse-forte);
+}
+
+.bas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-12);
+  padding-top: var(--space-24);
+  font-size: var(--texte-14);
+  color: var(--couleur-pied-discret);
+}
+
+.mentions {
+  display: flex;
+  gap: var(--space-20);
+}
+
+.lienDiscret {
+  color: var(--couleur-pied-discret);
+}
+
+@media (min-width: 640px) {
+  .pied {
+    padding: var(--space-80) var(--space-40) var(--space-40);
+  }
+
+  .colonnes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .pied {
+    padding: var(--space-80) var(--space-64) var(--space-48);
+  }
+
+  .colonnes {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: var(--space-48);
+  }
+}

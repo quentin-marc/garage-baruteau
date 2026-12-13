@@ -1,0 +1,15 @@
+.note {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-10);
+  min-height: var(--cible-min);
+  margin-top: var(--space-20);
+  font-size: var(--texte-15);
+  color: var(--couleur-texte);
+  text-decoration: none;
+}
+
+.note:hover {
+  text-decoration: underline;
+}

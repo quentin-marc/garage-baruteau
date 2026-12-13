@@ -1,0 +1,20 @@
+.photo {
+  width: 100%;
+  height: var(--photo-240);
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--arrondi-16);
+}
+
+@media (min-width: 640px) {
+  .photo {
+    height: var(--photo-320);
+  }
+}
+
+@media (min-width: 1024px) {
+  .photo {
+    height: var(--photo-480);
+    border-radius: var(--arrondi-24);
+  }
+}

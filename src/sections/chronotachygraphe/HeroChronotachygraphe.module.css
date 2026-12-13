@@ -1,0 +1,19 @@
+.photo {
+  object-position: 75% 50%;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  margin: var(--space-20) 0 0;
+  padding: var(--space-8) var(--space-16);
+  border-radius: var(--arrondi-pilule);
+  background: var(--couleur-fond-gris);
+  font-size: var(--texte-15);
+  font-weight: var(--graisse-forte);
+}
+
+.icone {
+  color: var(--couleur-accent);
+}

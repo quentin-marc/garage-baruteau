@@ -1,0 +1,29 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-12);
+  min-height: var(--cible-min);
+  text-decoration: none;
+}
+
+.image {
+  width: var(--logo-entete);
+  height: var(--logo-entete);
+  object-fit: contain;
+}
+
+.nom {
+  font-family: var(--police-titre);
+  font-weight: var(--graisse-forte);
+  font-size: var(--texte-18);
+  letter-spacing: var(--approche-sous-titre);
+  white-space: nowrap;
+}
+
+.clair {
+  color: var(--couleur-texte);
+}
+
+.sombre {
+  color: var(--couleur-fond);
+}
