@@ -9,6 +9,14 @@ import styles from './HeroPage.module.css';
 // Premier écran de chaque page : texte et boutons « Nous appeler » et « Itinéraire » à gauche,
 // grande photo à droite sur PC (en dessous sur mobile).
 
+/*
+ * Largeur occupée par la photo. Sur PC, elle remplit 560 px de haut en object-fit: cover : une
+ * photo en 3:2 s'affiche alors sur environ 840 px de large, quelle que soit la colonne.
+ * À garder identique à l'attribut imagesizes du préchargement dans index.html.
+ */
+const TAILLES_PHOTO =
+  '(min-width: 1024px) 840px, (min-width: 640px) calc(100vw - 80px), calc(100vw - 40px)';
+
 interface HeroPageProps {
   surtitre: string;
   titre: string;
@@ -53,7 +61,13 @@ export default function HeroPage({
           </div>
           {children}
         </div>
-        <Photo image={image} alt={alt} prioritaire className={`${styles.photo} ${classePhoto}`} />
+        <Photo
+          image={image}
+          alt={alt}
+          prioritaire
+          sizes={TAILLES_PHOTO}
+          className={`${styles.photo} ${classePhoto}`}
+        />
       </div>
     </section>
   );
